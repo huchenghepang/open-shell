@@ -1,0 +1,46 @@
+# Logs
+*.log
+*.out
+/tmp/
+/logs/
+
+# Build artifacts
+/build/
+/dist/
+*.tar.gz
+*.zip
+
+# Environment specific
+.env
+.settings.env.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Vim/Emacs swap files
+*.swp
+*.swo
+*~
+.sw[a-p]
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/*
+!/tmp/.gitkeep
+
+# Local configuration
+config/local/
+!config/local/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
